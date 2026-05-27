@@ -5,8 +5,8 @@
 
 
 ### src directory includes
-[x] App.java
-[x] Game.java
-[x] Grid.java
-[x] GridLayout.java
-[x] Player.java
+- [x] App.java
+- [x] Game.java
+- [x] Grid.java
+- [x] GridLayout.java
+- [x] Player.java
